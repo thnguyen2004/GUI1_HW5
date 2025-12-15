@@ -1,0 +1,29 @@
+// github username: thnguyen2004
+// Student email: Thomas_Nguyen3@student.uml.edu
+
+Implemented features and their status
+
+- The tile distribution and random tile drawing are fully working. Tiles are generated using the correct
+  Scrabble distribution and are randomly selected from the tile bag.
+
+- The tile rack and drag-and-drop functionality are fully working. Tiles can be dragged from the rack to
+  the board, returned to the rack, and invalid drops bounce back correctly.
+
+- The Scrabble board and square identification are fully working. The program correctly tracks which
+  tile is placed on which board square.
+
+- Bonus squares are fully working. Double letter and double word score squares apply the
+  correct multipliers during scoring.
+
+- Scoring is fully working. The score updates dynamically, requires at least two letters, prevents gaps,
+  and applies all bonus rules correctly.
+
+- The adjacency rule is fully working. After the first tile, all tiles must be placed directly next to an
+  existing tile or they are returned to the rack.
+
+- Multiple word play is fully working. After a word is scored, the board clears and only
+  enough tiles are drawn to refill the rack to seven.
+
+- Total score tracking is fully working. Scores accumulate across multiple words until the game is restarted.
+
+- The restart feature is fully working. Restarting resets the board, rack, scores, and tile distribution.

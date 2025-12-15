@@ -1,0 +1,47 @@
+<!-- github username: thnguyen2004 -->
+<!-- Student email: Thomas_Nguyen3@student.uml.edu -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scrabble HW5</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- jQuery & jQuery UI -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/themes/smoothness/jquery-ui.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js"></script>
+</head>
+<body>
+    <div id="parent">
+        <h1>Scrabble</h1>
+        <h3>
+            Create one word with no gap between letters.<br>
+            The word must contain at least 2 letters.
+        </h3>
+        <!-- Holds the player’s rack where letter tiles are displayed and dragged from -->
+        <div id="rack-wrapper">
+            <img id="rack-img" src="images/board/scrabble-tile-holder-406774_640.png">
+            <div id="rack"></div>
+        </div>
+        <!-- Contains the one-row Scrabble board where tiles are dropped to form words -->
+        <div id="board-wrapper">
+            <img id="board-img" src="images/board/Scrabble_Board_OneLine.png">
+            <div id="board"></div>
+        </div>
+        <!-- Displays scoring information and provides controls for scoring and restarting -->
+        <div id="score-panel">
+            <p>Word Score: <span id="current-score">0</span></p>
+            <p>Total Score: <span id="total-score">0</span></p>
+            <p>Tiles Remaining: <span id="tiles-remaining">100</span></p>
+            <button id="score-btn" disabled>Score Word</button>
+            <button id="restart-btn">Restart Game</button>
+        </div>
+    </div>
+
+    <!-- Source for linking js: https://www.w3schools.com/js/js_whereto.asp -->
+    <script src="scrabble.js"></script>
+</body>
+</html>

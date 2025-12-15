@@ -1,0 +1,115 @@
+/* github username: thnguyen2004 */
+/* Student email: Thomas_Nguyen3@student.uml.edu */
+
+/* Centers the game container and sets the default font */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container that holds the entire game */
+#parent {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    overflow-x: hidden;
+}
+
+/* Centers page headers */
+h1, h3 {
+    text-align: center;
+}
+
+/* Wrapper for the rack background image and tile container */
+#rack-wrapper {
+    position: relative;
+    width: 600px;
+    height: 150px;
+    margin: 0 auto 20px;
+}
+
+/* Background image for the tile holder */
+#rack-img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Container where draggable tiles are placed */
+#rack {
+    position: absolute;
+    top: 25px;
+    left: 40px;
+    display: flex;
+    z-index: 2;
+}
+
+/* Wrapper for the one-row Scrabble board */
+#board-wrapper {
+    position: relative;
+    width: 1095px;
+    height: 80px;
+    margin: 20px auto 0;
+}
+
+/* Background image of the board */
+#board-img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Container that holds droppable board squares */
+#board {
+    position: absolute;
+    inset: 0;
+}
+
+/* Individual board squares used as drop targets */
+.board-square {
+    position: absolute;
+}
+
+/* Controls the size and cursor behavior of letter tiles */
+.tile {
+    width: 73px;
+    height: 73px;
+    cursor: grab;
+}
+
+/* Changes cursor when a tile is being dragged */
+.tile:active {
+    cursor: grabbing;
+}
+
+/* Displays scores and game control buttons */
+#score-panel {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Styling for score text */
+#score-panel p {
+    font-size: 18px;
+    margin: 6px 0;
+}
+
+/* Shared button styling */
+#score-btn,
+#restart-btn {
+    padding: 6px 14px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Adds spacing between the two buttons */
+#restart-btn {
+    margin-left: 10px;
+}
