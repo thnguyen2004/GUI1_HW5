@@ -1,7 +1,11 @@
 // github username: thnguyen2004
 // Student email: Thomas_Nguyen3@student.uml.edu
 
-Implemented features and their status
+a (Github Application URL): https://thnguyen2004.github.io/GUI1_HW5/
+
+b (Github Repo Link): https://github.com/thnguyen2004/GUI1_HW5
+
+c (Implemented features and their status):
 
 - The tile distribution and random tile drawing are fully working. Tiles are generated using the correct
   Scrabble distribution and are randomly selected from the tile bag.
